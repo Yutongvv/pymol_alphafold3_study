@@ -1,0 +1,26 @@
+# Local editor/tool state
+.codex
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Python/cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# AlphaFold / PyMOL generated outputs
+fold_*/
+*.zip
+*.pse
+
+# Logs and scratch files
+*.log
+tmp/
+scratch/
